@@ -1,0 +1,17 @@
+[
+    {
+        "amount": 13.24,
+        "date": "2025-03-31",
+        "category": "Business"
+    },
+    {
+        "amount": 15.15,
+        "date": "2026-06-06",
+        "category": "Housing"
+    },
+    {
+        "amount": 35.89,
+        "date": "2024-11-03",
+        "category": "Food"
+    }
+]
